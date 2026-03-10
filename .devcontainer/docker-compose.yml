@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  app-vscode-stock:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ..:/workspaces/vscode-stock:cached
+    
+    # 保持容器运行
+    command: sleep infinity
+
+    # 设置工作目录
+    working_dir: /workspaces/vscode-stock
+
+    # 如果需要端口转发，可以在这里配置
+    # ports:
+    #   - "3000:3000"

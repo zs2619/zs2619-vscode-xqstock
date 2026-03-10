@@ -1,0 +1,27 @@
+{
+	"name": "Node.js & TypeScript",
+	"dockerComposeFile": "docker-compose.yml",
+	"service": "app-vscode-stock",
+	"workspaceFolder": "/workspaces/vscode-stock",
+
+	// 配置容器创建后的设置
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"dbaeumer.vscode-eslint"
+			]
+		}
+	},
+
+	// 连接后执行的命令
+	"postCreateCommand": "npm install",
+
+	// 使用 'forwardPorts' 可以在本地访问容器内的端口
+	// "forwardPorts": [],
+
+	// 使用 'postStartCommand' 在容器启动后运行命令
+	// "postStartCommand": "npm run watch",
+
+	// 指定连接时的用户
+	"remoteUser": "node"
+}
